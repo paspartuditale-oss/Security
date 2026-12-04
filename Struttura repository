@@ -1,0 +1,26 @@
+AthenaSecurity/
+│
+├── README.md
+├── LICENSE
+├── .gitignore
+│
+├── docs/
+│   ├── screenshots/
+│   ├── architecture.md
+│
+├── frontend/
+│   ├── index.html
+│   ├── css/
+│   ├── js/
+│
+├── backend/
+│   ├── api/
+│   ├── services/
+│
+├── mobile/
+│   ├── flutter_app/
+│
+└── assets/
+    ├── logo.png
+    ├── sounds/
+    └── animations/
